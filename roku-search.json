@@ -2674,6 +2674,52 @@
       }
     },
     {
+      "id": "AT-z9tWGFeLoO0",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "Part 1 of 2 Revisit walked into City Hall turned into community meeting with the people"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-06-03",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-z9tWGFeLoO0/first-amendment-audit-z9tWGFeLoO0_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 913033,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "AT-z9tWGFeLoO0"
+          }
+        ]
+      }
+    },
+    {
       "id": "FYF-02-FYvEwmH0",
       "type": "shortForm",
       "titles": [
