@@ -1279,7 +1279,7 @@
       "images": [
         {
           "type": "main",
-          "url": "https://archive.org/download/first-amendment-audit-QoOx6H0V9uQ/first-amendment-audit-QoOx6H0V9uQ_itemimage.jpg"
+          "url": "https://audittv.us/assets/videos/placeholder-v1.jpg"
         }
       ],
       "durationInMilliseconds": 886000,
@@ -1841,6 +1841,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "AT-_HWQfHVjKS4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AT-aiOOCpOr8p8",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "A Routine Government Audit Turns Into Something Much Bigger!"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2026-12-04",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-aiOOCpOr8p8/first-amendment-audit-aiOOCpOr8p8_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1138900,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "AT-aiOOCpOr8p8"
           }
         ]
       }
@@ -2659,7 +2705,7 @@
       "images": [
         {
           "type": "main",
-          "url": "https://archive.org/download/first-amendment-audit-ymNoSfr15Eo/first-amendment-audit-ymNoSfr15Eo_itemimage.jpg"
+          "url": "https://audittv.us/assets/videos/placeholder-v1.jpg"
         }
       ],
       "durationInMilliseconds": 674000,
@@ -16428,6 +16474,52 @@
       }
     },
     {
+      "id": "HCRI-DfzOuN7SLy4",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "Jacksonville Sky Line/First Amendment Audit"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "HonorYourOath Civil Rights Investigations — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2013-03-06",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "HonorYourOath Civil Rights Investigations",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-DfzOuN7SLy4/first-amendment-audit-DfzOuN7SLy4_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 788133,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "HCRI-DfzOuN7SLy4"
+          }
+        ]
+      }
+    },
+    {
       "id": "HCRI-DxK16sEPVME",
       "type": "shortForm",
       "titles": [
@@ -19449,7 +19541,7 @@
       "images": [
         {
           "type": "main",
-          "url": "https://archive.org/download/first-amendment-audit-v4ArIy2xapU/first-amendment-audit-v4ArIy2xapU_itemimage.jpg"
+          "url": "https://audittv.us/assets/videos/placeholder-v1.jpg"
         }
       ],
       "durationInMilliseconds": 748000,
@@ -22071,7 +22163,7 @@
       "images": [
         {
           "type": "main",
-          "url": "https://archive.org/download/first-amendment-audit-RCrOWcQZvw0/first-amendment-audit-RCrOWcQZvw0_itemimage.jpg"
+          "url": "https://audittv.us/assets/videos/placeholder-v1.jpg"
         }
       ],
       "durationInMilliseconds": 867000,
