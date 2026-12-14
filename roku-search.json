@@ -6,6 +6,52 @@
   ],
   "assets": [
     {
+      "id": "AT--TX9mz4eEW0",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "MUST WATCH!!!! Unhinged Janitor Becomes Interloper, Police Arrive for NO CRIME!!!"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-01-24",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit--TX9mz4eEW0/first-amendment-audit--TX9mz4eEW0_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 3521367,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "AT--TX9mz4eEW0"
+          }
+        ]
+      }
+    },
+    {
       "id": "AT-0LcSVsW_tcs",
       "type": "tvspecial",
       "titles": [
@@ -47,6 +93,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "AT-0LcSVsW_tcs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AT-114UceoNuwo",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "MUST WATCH Unhinged Public Servant Calling Cops Because Of What???? (Part 2) Fail +"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-03-25",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-114UceoNuwo/first-amendment-audit-114UceoNuwo_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 2969833,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "AT-114UceoNuwo"
           }
         ]
       }
@@ -231,6 +323,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "AT-3saNsCJYTpE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AT-5crbi368dmM",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "Body Worn Camera of Officer in breach of Peace 1 of 2"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2023-10-18",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-5crbi368dmM/first-amendment-audit-5crbi368dmM_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1622700,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "AT-5crbi368dmM"
           }
         ]
       }
@@ -1064,6 +1202,52 @@
       }
     },
     {
+      "id": "AT-LTzb4U7g4vI",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "(Snippet) INSANE / Call Cops/ When I ask you to sit down you must Comply"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-03-22",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-LTzb4U7g4vI/first-amendment-audit-LTzb4U7g4vI_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 325800,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "AT-LTzb4U7g4vI"
+          }
+        ]
+      }
+    },
+    {
       "id": "AT-MOG_lFSYLo4",
       "type": "shortForm",
       "titles": [
@@ -1197,6 +1381,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "AT-NU7nP3iWWFU"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AT-NXFzrf156vo",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "MUST WATCH Unhinged Public Servant Calling Cops Because Of What???? (Part 1)"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-03-24",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-NXFzrf156vo/first-amendment-audit-NXFzrf156vo_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1713500,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "AT-NXFzrf156vo"
           }
         ]
       }
@@ -2214,6 +2444,52 @@
       }
     },
     {
+      "id": "AT-f1V6yyi6_iE",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "I've been Working here for 5 Years!!!!!"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-04-07",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-f1V6yyi6_iE/first-amendment-audit-f1V6yyi6_iE_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1688767,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "AT-f1V6yyi6_iE"
+          }
+        ]
+      }
+    },
+    {
       "id": "AT-gAbUOSJrmk8",
       "type": "tvspecial",
       "titles": [
@@ -2398,6 +2674,98 @@
       }
     },
     {
+      "id": "AT-jqoTf8VMx5A",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "DMV Lobby camera demonstrates harass and assault citizen reading Public poster"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2023-10-20",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://audittv.us/assets/videos/placeholder-v1.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1521600,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "sd",
+            "playId": "AT-jqoTf8VMx5A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AT-mJR6zM0spEY",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "This Government School District did What??"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-05-02",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-mJR6zM0spEY/first-amendment-audit-mJR6zM0spEY_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1048900,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "AT-mJR6zM0spEY"
+          }
+        ]
+      }
+    },
+    {
       "id": "AT-mNAO3ZcsSMk",
       "type": "shortForm",
       "titles": [
@@ -2485,6 +2853,144 @@
             "license": "free",
             "quality": "hd",
             "playId": "AT-mU3PIDUz5fI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AT-meEUUtQcz6Q",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "The Oakton College Trilogy"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-04-26",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-meEUUtQcz6Q/first-amendment-audit-meEUUtQcz6Q_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1800300,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "AT-meEUUtQcz6Q"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AT-o0GYFbcDGg8",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "Cops Called!!! Supervisor Admits to Intentionally Concealing Public Records? Felony?"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-01-27",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-o0GYFbcDGg8/first-amendment-audit-o0GYFbcDGg8_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 3023533,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "AT-o0GYFbcDGg8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AT-o5wQ30meIo0",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "Revisit / Demeanor Dean of Enrollment Stubborn Insistence /he might be in his \"Fief\" MUST WATCH!!"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-03-26",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-o5wQ30meIo0/first-amendment-audit-o5wQ30meIo0_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 2885600,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "AT-o5wQ30meIo0"
           }
         ]
       }
@@ -2715,6 +3221,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "AT-rufiVDbluI8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "AT-scKez00AHr0",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "Private Person Walks into Government Grounds and then this Happens."
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Audit Them — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-01-29",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Audit Them",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-scKez00AHr0/first-amendment-audit-scKez00AHr0_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 772167,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "AT-scKez00AHr0"
           }
         ]
       }
@@ -10218,6 +10770,52 @@
       }
     },
     {
+      "id": "GGA-HEH4eiY-p2U",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "WE FOUND HIM ! HES GOING AROUND FILMING ASKING QUESTIONS ! | VA MEDICAL CENTER  NYC"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Good Guy Activism — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-07-07",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Good Guy Activism",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-HEH4eiY-p2U/first-amendment-audit-HEH4eiY-p2U_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 2931467,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "GGA-HEH4eiY-p2U"
+          }
+        ]
+      }
+    },
+    {
       "id": "GGA-Hy-B-3XJ3iI",
       "type": "tvspecial",
       "titles": [
@@ -11133,6 +11731,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "GGA-NftQ-YfWQ-E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GGA-ODEpdljGDz0",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "DONT Fü*%inG TOUCH ME !"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Good Guy Activism — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-07-25",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Good Guy Activism",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-ODEpdljGDz0/first-amendment-audit-ODEpdljGDz0_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 880267,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "GGA-ODEpdljGDz0"
           }
         ]
       }
@@ -12058,6 +12702,52 @@
       }
     },
     {
+      "id": "GGA-VzWB31yATuA",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "CLINIC MANAGER CALLS COPS OVER A CAMERA"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Good Guy Activism — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-07-21",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Good Guy Activism",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-VzWB31yATuA/first-amendment-audit-VzWB31yATuA_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1866200,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "GGA-VzWB31yATuA"
+          }
+        ]
+      }
+    },
+    {
       "id": "GGA-W5UhM_O8UXQ",
       "type": "tvspecial",
       "titles": [
@@ -12886,6 +13576,52 @@
       }
     },
     {
+      "id": "GGA-_9_jfKtpZNc",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "GONE POSTAL | WHAT IF THEY DONT LIKE IT ?"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Good Guy Activism — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-07-15",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Good Guy Activism",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-_9_jfKtpZNc/first-amendment-audit-_9_jfKtpZNc_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1199633,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "GGA-_9_jfKtpZNc"
+          }
+        ]
+      }
+    },
+    {
       "id": "GGA-_HdjSdLVf80",
       "type": "shortForm",
       "titles": [
@@ -13203,6 +13939,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "GGA-cfmmbU9GMGI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GGA-clmZEw7aY_U",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "FIREFIGHTER CURSES OUT CAMERMAN | IGNORANT STATE PEACE OFFICERS GET OWNED"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Good Guy Activism — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-07-16",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Good Guy Activism",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-clmZEw7aY_U/first-amendment-audit-clmZEw7aY_U_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1207033,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "GGA-clmZEw7aY_U"
           }
         ]
       }
@@ -14036,6 +14818,52 @@
       }
     },
     {
+      "id": "GGA-iomNt4Wd7KA",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "UNLAWFUL DETAINMENT | YOU ARE SUSPICIOUS"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Good Guy Activism — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-07-24",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Good Guy Activism",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-iomNt4Wd7KA/first-amendment-audit-iomNt4Wd7KA_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 788100,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "GGA-iomNt4Wd7KA"
+          }
+        ]
+      }
+    },
+    {
       "id": "GGA-jAN6Kj-V570",
       "type": "shortForm",
       "titles": [
@@ -14859,6 +15687,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "GGA-rAodekw4e_s"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GGA-rQElLp1haM0",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "$191K IN LAWSUITS | WORSE PUBLIC SERVANTS EVER"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Good Guy Activism — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-07-18",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Good Guy Activism",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-rQElLp1haM0/first-amendment-audit-rQElLp1haM0_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1250967,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "GGA-rQElLp1haM0"
           }
         ]
       }
@@ -16658,6 +17532,52 @@
       }
     },
     {
+      "id": "HCRI-42wJblK0jRo",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "You’re Being Disruptive."
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "HonorYourOath Civil Rights Investigations — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2023-06-14",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "HonorYourOath Civil Rights Investigations",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-42wJblK0jRo/first-amendment-audit-42wJblK0jRo_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 444233,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "HCRI-42wJblK0jRo"
+          }
+        ]
+      }
+    },
+    {
       "id": "HCRI-6OiuvSXmEw0",
       "type": "shortForm",
       "titles": [
@@ -16975,6 +17895,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "HCRI-85vyu2xZ_U4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HCRI-9_MPAKdWZmM",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "No Begging At Church?"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "HonorYourOath Civil Rights Investigations — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2024-01-29",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "HonorYourOath Civil Rights Investigations",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-9_MPAKdWZmM/first-amendment-audit-9_MPAKdWZmM_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 358033,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "HCRI-9_MPAKdWZmM"
           }
         ]
       }
@@ -19694,6 +20660,52 @@
       }
     },
     {
+      "id": "HCRI-o73vtNUtjIs",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "Go On, Get Moving."
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "HonorYourOath Civil Rights Investigations — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2024-04-17",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "HonorYourOath Civil Rights Investigations",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-o73vtNUtjIs/first-amendment-audit-o73vtNUtjIs_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 413400,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "HCRI-o73vtNUtjIs"
+          }
+        ]
+      }
+    },
+    {
       "id": "HCRI-oByHZ9C0y_A",
       "type": "shortForm",
       "titles": [
@@ -20108,6 +21120,52 @@
       }
     },
     {
+      "id": "HCRI-rI4D6dVtUcg",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "Free Speech Is Not A Crime."
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "HonorYourOath Civil Rights Investigations — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2024-07-03",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "HonorYourOath Civil Rights Investigations",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-rI4D6dVtUcg/first-amendment-audit-rI4D6dVtUcg_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 617433,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "HCRI-rI4D6dVtUcg"
+          }
+        ]
+      }
+    },
+    {
       "id": "HCRI-reDXRjrFeeg",
       "type": "shortForm",
       "titles": [
@@ -20241,6 +21299,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "HCRI-sR8WR6qgF9A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HCRI-t4dDKksQAqQ",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "Cuffed & Stuffed - Hattiesburg Mississippi."
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "HonorYourOath Civil Rights Investigations — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2023-10-11",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "HonorYourOath Civil Rights Investigations",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-t4dDKksQAqQ/first-amendment-audit-t4dDKksQAqQ_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 855900,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "HCRI-t4dDKksQAqQ"
           }
         ]
       }
@@ -22040,6 +23144,52 @@
       }
     },
     {
+      "id": "JF-CFXn675yimY",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "Part 3 - When Men Are Of The Mentality That They Can Grant And Revoke The Rights Of Others"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "James Freeman — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2021-08-20",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "James Freeman",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-CFXn675yimY/first-amendment-audit-CFXn675yimY_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1067600,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "JF-CFXn675yimY"
+          }
+        ]
+      }
+    },
+    {
       "id": "JF-DUbHpzG7peg",
       "type": "shortForm",
       "titles": [
@@ -22127,6 +23277,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "JF-EB0i2asMOBM"
+          }
+        ]
+      }
+    },
+    {
+      "id": "JF-F3vhetT-UZc",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "Re-Up: Forney Texas - Can I Help You?  No.  How About Now?  No.  How About Now?  No.  How Ab..."
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "James Freeman — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2020-01-16",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "James Freeman",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-F3vhetT-UZc/first-amendment-audit-F3vhetT-UZc_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1388800,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "JF-F3vhetT-UZc"
           }
         ]
       }
@@ -22725,6 +23921,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "JF-MWLBLObo0nE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "JF-MiD9rCiAt5E",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "You Need A BUILDING PERMIT To Record In Public"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "James Freeman — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2021-05-27",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "James Freeman",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-MiD9rCiAt5E/first-amendment-audit-MiD9rCiAt5E_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1576733,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "JF-MiD9rCiAt5E"
           }
         ]
       }
@@ -23507,6 +24749,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "JF-UeZ-RDZnIbs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "JF-VbfCZ3Xhvlo",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "Re-Upload - Have A Seat On The Curb Deputy"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "James Freeman — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2020-03-15",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "James Freeman",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-VbfCZ3Xhvlo/first-amendment-audit-VbfCZ3Xhvlo_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 333433,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "JF-VbfCZ3Xhvlo"
           }
         ]
       }
@@ -24800,6 +26088,98 @@
       }
     },
     {
+      "id": "JF-kzghTM0EdLc",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "We Have Brute Force We Don't Need Law"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "James Freeman — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2024-07-16",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "James Freeman",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-kzghTM0EdLc/first-amendment-audit-kzghTM0EdLc_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 864900,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "JF-kzghTM0EdLc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "JF-lyewhGC34xI",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "For Your Safety, Don't Record State Police"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "James Freeman — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2022-04-13",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "James Freeman",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-lyewhGC34xI/first-amendment-audit-lyewhGC34xI_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 681900,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "JF-lyewhGC34xI"
+          }
+        ]
+      }
+    },
+    {
       "id": "JF-mj0_uxYa5R0",
       "type": "shortForm",
       "titles": [
@@ -25950,6 +27330,52 @@
       }
     },
     {
+      "id": "KN-4sH1eCuDL4M",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "INCOMPETENT KY COPS VIOLATE RIGHTS OF JOURNALIST - First Amendment Audit"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "KULT News — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2023-10-31",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "KULT News",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-4sH1eCuDL4M/first-amendment-audit-4sH1eCuDL4M_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 2862767,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "KN-4sH1eCuDL4M"
+          }
+        ]
+      }
+    },
+    {
       "id": "KN-5qDB8kZYJpA",
       "type": "tvspecial",
       "titles": [
@@ -26359,6 +27785,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "KN-AQqU9-8urCI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "KN-B3yxkBC_fDY",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "“I KNOW YOU’RE NOT ALLOWED TO DO THIS”"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "KULT News — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2023-10-21",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "KULT News",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-B3yxkBC_fDY/first-amendment-audit-B3yxkBC_fDY_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 3086267,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "KN-B3yxkBC_fDY"
           }
         ]
       }
@@ -28388,6 +29860,52 @@
       }
     },
     {
+      "id": "KN-eUUH2jcp_II",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "REQUIRED TO ID FOR TAKING PHOTOS IN PUBLIC?"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "KULT News — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2023-10-27",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "KULT News",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-eUUH2jcp_II/first-amendment-audit-eUUH2jcp_II_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1715067,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "KN-eUUH2jcp_II"
+          }
+        ]
+      }
+    },
+    {
       "id": "KN-fcFJ7Ypc03s",
       "type": "tvspecial",
       "titles": [
@@ -29676,6 +31194,52 @@
       }
     },
     {
+      "id": "KN-pHhr41LjGac",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "SWIFTIE ASSAULTS PAPARAZZI w/HER CAR - FIRST AMENDMENT AUDIT"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "KULT News — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2023-10-23",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "KULT News",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-pHhr41LjGac/first-amendment-audit-pHhr41LjGac_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 726033,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "KN-pHhr41LjGac"
+          }
+        ]
+      }
+    },
+    {
       "id": "KN-pNO-g9pbFms",
       "type": "tvspecial",
       "titles": [
@@ -30499,6 +32063,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "KN-xtV25iZ2wZM"
+          }
+        ]
+      }
+    },
+    {
+      "id": "KN-y6Azk73pgrw",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "BAD WACKY TABACKY IN OHIO?! - First Amendment Audit"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "KULT News — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2023-10-24",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "KULT News",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-y6Azk73pgrw/first-amendment-audit-y6Azk73pgrw_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1472733,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "KN-y6Azk73pgrw"
           }
         ]
       }
@@ -32620,6 +34230,52 @@
       }
     },
     {
+      "id": "NHN-EATKhQH-wBU",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "MAINE CRIMINAL JUSTICE ACADEMY **TRAINING DAY** SHUTDOWN/DISMISSED 1ST AMENDMENT AUDIT (PART 1)"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Press NH Now — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2021-12-22",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Press NH Now",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-EATKhQH-wBU/first-amendment-audit-EATKhQH-wBU_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1916833,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "NHN-EATKhQH-wBU"
+          }
+        ]
+      }
+    },
+    {
       "id": "NHN-FM7EMwxctC4",
       "type": "tvspecial",
       "titles": [
@@ -33075,6 +34731,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "NHN-HkhZz_cFUEA"
+          }
+        ]
+      }
+    },
+    {
+      "id": "NHN-HpV-V-t8Gxo",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "MAINE CRIMINAL JUSTICE ACADEMY **TRAINING DAY** SHUTDOWN/DISMISSED 1ST AMENDMENT AUDIT (PART 2)"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Press NH Now — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2021-12-27",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Press NH Now",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-HpV-V-t8Gxo/first-amendment-audit-HpV-V-t8Gxo_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1042233,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "NHN-HpV-V-t8Gxo"
           }
         ]
       }
@@ -34547,6 +36249,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "NHN-RIMUxEC1kY0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "NHN-S2vLpA5apO0",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "*1ST AMENDMENT AUDIT* I DONT ANSWER QUESTIONS (NAMES RIGHT HERE) LIEUTENANT DISMISSED"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Press NH Now — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2022-02-21",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Press NH Now",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-S2vLpA5apO0/first-amendment-audit-S2vLpA5apO0_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1317367,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "NHN-S2vLpA5apO0"
           }
         ]
       }
@@ -36714,6 +38462,52 @@
       }
     },
     {
+      "id": "NHN-fHP_jilFu4g",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "*DARREN ALERT* SNOWFLAKE GETS DISMISSED/ HAMPTON, NH POLICE GETS THE RIGHT HERE TREATMENT"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Press NH Now — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2022-02-02",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Press NH Now",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-fHP_jilFu4g/first-amendment-audit-fHP_jilFu4g_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1034500,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "NHN-fHP_jilFu4g"
+          }
+        ]
+      }
+    },
+    {
       "id": "NHN-g3pTRmgkY5A",
       "type": "tvspecial",
       "titles": [
@@ -38784,6 +40578,52 @@
       }
     },
     {
+      "id": "NHN-sXi2kpGzY54",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "*KARENS GONE WILD* POST OFFICE (1ST AMENDMENT AUDIT) QUECHEE, VERMONT"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Press NH Now — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2022-02-15",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Press NH Now",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-sXi2kpGzY54/first-amendment-audit-sXi2kpGzY54_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1155233,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "NHN-sXi2kpGzY54"
+          }
+        ]
+      }
+    },
+    {
       "id": "NHN-skuY5aQvb2Y",
       "type": "tvspecial",
       "titles": [
@@ -39331,6 +41171,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "NHN-v9PEsBnVB68"
+          }
+        ]
+      }
+    },
+    {
+      "id": "NHN-x08i54YN9z0",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "USPS MAIL CARRIER GETS CAUGHT *PARKING ILLEGALLY* AT BUS STOP CONCORD, NH PD GET SHUTDOWN"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Press NH Now — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2022-02-08",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Press NH Now",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-x08i54YN9z0/first-amendment-audit-x08i54YN9z0_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1196467,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "NHN-x08i54YN9z0"
           }
         ]
       }
@@ -40762,6 +42648,52 @@
       }
     },
     {
+      "id": "TA-8xsX-9CwZ8w",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "Should I DUMP My New Girlfriend? She Hasn't Kissed Me In a WEEK | CHEST WORKOUT"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Too Apree — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-09-09",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Too Apree",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-8xsX-9CwZ8w/first-amendment-audit-8xsX-9CwZ8w_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 770067,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "TA-8xsX-9CwZ8w"
+          }
+        ]
+      }
+    },
+    {
       "id": "TA-92RqikyzWpo",
       "type": "shortForm",
       "titles": [
@@ -42096,6 +44028,98 @@
       }
     },
     {
+      "id": "TA-XpJvUB_tcf0",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "I Moved in With Her After THREE DAYS.. Too Soon?!"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Too Apree — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-08-25",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Too Apree",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-XpJvUB_tcf0/first-amendment-audit-XpJvUB_tcf0_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 2525767,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "TA-XpJvUB_tcf0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TA-ZaIzIkVt6x0",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "She UNFRIENDZONED Me!! 💕 Our First Workout as a Couple"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Too Apree — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-08-24",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Too Apree",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-ZaIzIkVt6x0/first-amendment-audit-ZaIzIkVt6x0_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 890667,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "TA-ZaIzIkVt6x0"
+          }
+        ]
+      }
+    },
+    {
       "id": "TA-ZtMQ6CKyewU",
       "type": "shortForm",
       "titles": [
@@ -42878,6 +44902,52 @@
       }
     },
     {
+      "id": "TA-oN9DdAcJyts",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "We Got Banned From Every Gold's Gym on Planet Earth"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Too Apree — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-09-23",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Too Apree",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-oN9DdAcJyts/first-amendment-audit-oN9DdAcJyts_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1155400,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "TA-oN9DdAcJyts"
+          }
+        ]
+      }
+    },
+    {
       "id": "TA-oc7ribKZVjM",
       "type": "shortForm",
       "titles": [
@@ -43149,6 +45219,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "TA-rJxfJNVZKek"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TA-tzIIuA4Qv7A",
+      "type": "shortForm",
+      "titles": [
+        {
+          "value": "Not Your Average Fitness Couple.. Our Sunday Hits Different 💪"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Too Apree — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-09-04",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Too Apree",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-tzIIuA4Qv7A/first-amendment-audit-tzIIuA4Qv7A_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 715833,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "TA-tzIIuA4Qv7A"
           }
         ]
       }
