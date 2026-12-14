@@ -9896,6 +9896,52 @@
       }
     },
     {
+      "id": "GGA-88xc4thc9EM",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "THIS DARREN GETS OWNED | CALLS POLICE TO ENFORCE HIS FEELINGS | WALK OF SHAME !"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "Good Guy Activism — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2025-07-04",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "Good Guy Activism",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-88xc4thc9EM/first-amendment-audit-88xc4thc9EM_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 1963267,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "GGA-88xc4thc9EM"
+          }
+        ]
+      }
+    },
+    {
       "id": "GGA-8GvqAC_s09s",
       "type": "tvspecial",
       "titles": [
@@ -29855,6 +29901,52 @@
             "license": "free",
             "quality": "hd",
             "playId": "KN-av-olJMpYhw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "KN-bEejmc0JhXE",
+      "type": "tvspecial",
+      "titles": [
+        {
+          "value": "DUMBEST COP IN AMERICA FOUND IN OHIO? - FIRST AMENDMENT AUDIT"
+        }
+      ],
+      "shortDescriptions": [
+        {
+          "value": "KULT News — First Amendment audit and public accountability recording."
+        }
+      ],
+      "releaseDate": "2023-10-07",
+      "genres": [
+        "public affairs"
+      ],
+      "credits": [
+        {
+          "name": "KULT News",
+          "role": "producer"
+        }
+      ],
+      "advisoryRatings": [
+        {
+          "source": "USA_PR",
+          "value": "TV-MA"
+        }
+      ],
+      "images": [
+        {
+          "type": "main",
+          "url": "https://archive.org/download/first-amendment-audit-bEejmc0JhXE/first-amendment-audit-bEejmc0JhXE_itemimage.jpg"
+        }
+      ],
+      "durationInMilliseconds": 3766833,
+      "content": {
+        "playOptions": [
+          {
+            "license": "free",
+            "quality": "hd",
+            "playId": "KN-bEejmc0JhXE"
           }
         ]
       }
